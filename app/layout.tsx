@@ -14,8 +14,11 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "PocketVault | Secure & Offline",
-  description: "Secure your digital life with elegance. An open-source, offline-first expense tracker and password manager.",
+  title: "PocketVault | mypocketvault.space - Secure & Offline",
+  description: "Secure your digital life with elegance. An open-source, offline-first expense tracker and password manager at mypocketvault.space.",
+  verification: {
+    google: "_wtMzrHowO7oDihkqk7VdzLv-hyLQOtb6Mv1TEXJb40",
+  },
 };
 
 export default function RootLayout({
@@ -61,7 +64,7 @@ export default function RootLayout({
             </div>
           </div>
           <div className="footer-bottom">
-            © {new Date().getFullYear()} PocketVault. All rights reserved.
+            © {new Date().getFullYear()} PocketVault - mypocketvault.space. All rights reserved.
           </div>
         </footer>
       </body>
