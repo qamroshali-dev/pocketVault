@@ -25,10 +25,7 @@ export default function Home() {
                         <h3>No Account Needed</h3>
                         <p>Start managing your data instantly. No sign-ups, no logins, no personal info collection.</p>
                     </div>
-                    <div className="feature-card">
-                        <h3>Biometric Lock</h3>
-                        <p>Access your vault with Fingerprint or Face ID for a seamless and secure experience.</p>
-                    </div>
+
                 </div>
             </section>
 
